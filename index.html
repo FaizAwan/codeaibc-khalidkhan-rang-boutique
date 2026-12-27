@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="ur"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rang Boutique — Sample</title><style>
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{overflow-x:hidden;line-height:1.55}img,svg{max-width:100%}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button{cursor:pointer}
+.rv{opacity:0;transform:translateY(34px);transition:.8s cubic-bezier(.2,.8,.2,1)}.rv.on{opacity:1;transform:none}
+.mq{overflow:hidden;white-space:nowrap}.mq div{display:inline-block;animation:mq 22s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-14px) rotate(1deg)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}100%{box-shadow:0 0 0 18px rgba(37,211,102,0)}}
+.waFloat{position:fixed;right:16px;bottom:16px;z-index:50;background:#25d366;color:#fff;font-weight:800;padding:14px 18px;border-radius:999px;animation:pulse 1.8s infinite}
+input,select,textarea{width:100%;padding:13px 14px;border-radius:12px;border:2px solid #0002;background:#fff;color:#111}
+label{font-weight:700;font-size:.9rem;display:block;margin:10px 0 5px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+
+body{font-family:'Playfair Display',Georgia,serif;background:#fff7f8;color:#4a1020}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;background:#4a1020;color:#ffe4e6;position:sticky;top:0;z-index:9}
+.logo{font-size:1.6rem;letter-spacing:3px}.logo span{color:#f9a8d4}.tag{border:1px solid #f9a8d4;padding:4px 12px;border-radius:999px;font-family:Arial;font-size:.72rem;font-weight:800}
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:78vh}
+.heroL{padding:64px 8%;display:flex;flex-direction:column;justify-content:center}
+h1{font-size:clamp(2.8rem,6vw,5rem);line-height:1.02}h1 em{color:#be123c}
+.btn{display:inline-block;background:#be123c;color:#fff;padding:15px 30px;border-radius:999px;font-family:Arial;font-weight:900;margin-top:22px;width:fit-content}
+.heroR{background:linear-gradient(160deg,#881337,#be123c 45%,#f472b6);position:relative;overflow:hidden;display:grid;place-items:center}
+.heroR .dress{font-size:11rem;animation:floaty 5s ease-in-out infinite;filter:drop-shadow(0 30px 30px #0007)}
+.petal{position:absolute;font-size:1.6rem;animation:fall 7s linear infinite;opacity:.85}@keyframes fall{from{transform:translateY(-10vh) rotate(0)}to{transform:translateY(85vh) rotate(320deg)}}
+.mq{background:#f9a8d4;color:#4a1020;font-family:Arial;font-weight:900;padding:10px 0}
+section{padding:52px 6%}h2{font-size:2.4rem;margin-bottom:8px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 24px;font-family:Arial}.filters button{padding:11px 20px;border-radius:999px;border:2px solid #be123c;background:#fff;color:#be123c;font-weight:900}.filters button.act{background:#be123c;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#fff;border-radius:8px 34px 8px 34px;overflow:hidden;box-shadow:0 16px 34px #88133722;transition:.3s}.card:hover{transform:translateY(-7px)}
+.art{height:190px;display:grid;place-items:center;font-size:4.6rem}.card .in{padding:18px}.price{font-family:Arial;font-weight:900;color:#be123c;font-size:1.25rem}
+.sizes{display:flex;gap:8px;margin:12px 0;font-family:Arial}.sizes button{flex:1;padding:10px;border:2px solid #f9a8d4;background:#fff;border-radius:10px;font-weight:900}.sizes button.act{background:#4a1020;color:#fff;border-color:#4a1020}
+.card .pick{width:100%;padding:13px;border:0;background:#be123c;color:#fff;font-family:Arial;font-weight:900;border-radius:12px}
+form{background:#4a1020;color:#ffe4e6;border-radius:30px;padding:30px;max-width:760px;margin:auto;font-family:Arial}
+.slip{background:#fff7f8;color:#4a1020;border-radius:14px;padding:16px;white-space:pre-line;margin:14px 0}
+footer{text-align:center;padding:28px;font-family:Arial;color:#9f1239}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.heroR{min-height:320px}.heroR .dress{font-size:7rem}}
+</style></head><body><nav><div class="logo">RANG <span>BOUTIQUE</span></div><span class="tag">SAMPLE</span></nav>
+<header class="hero"><div class="heroL rv on"><p style="font-family:Arial;font-weight:900;color:#be123c;letter-spacing:2px">🌸 NAYI COLLECTION</p><h1>Rang jo<br><em>dil ko</em><br>bha jaye.</h1><p style="font-family:Arial;margin-top:16px">Sample collection aur qeematein. Size chunein, order WhatsApp par bhejein — Cash / JazzCash / Easypaisa.</p><a class="btn" href="#col">Collection Dekhein</a></div>
+<div class="heroR"><span class="petal" style="left:12%">🌸</span><span class="petal" style="left:45%;animation-delay:2s">🌺</span><span class="petal" style="left:78%;animation-delay:4s">🌸</span><div class="dress" data-tilt>👗</div></div></header>
+<div class="mq"><div>🌸 LAWN ✦ ✨ FANCY ✦ 👰 BRIDAL ✦ SAMPLE PRICES ✦ SIZE S–XL ✦ 🌸 LAWN ✦ ✨ FANCY ✦ 👰 BRIDAL ✦ SAMPLE PRICES ✦ SIZE S–XL&nbsp;</div></div>
+<section id="col"><h2 class="rv">Collection</h2><div class="filters" id="filters"></div><div class="grid" id="grid"></div></section>
+<section><h2 class="rv" style="text-align:center">Order</h2><form id="form" class="rv"><label>Naam</label><input id="name" required><label>Mobile</label><input id="mob" required placeholder="03xx xxxxxxx"><label>Dress</label><input id="item" readonly><label>Size</label><select id="size"><option>S</option><option selected>M</option><option>L</option><option>XL</option></select><label>Payment</label><select id="pay"><option>Cash on Delivery</option><option>JazzCash</option><option>Easypaisa</option></select><div class="slip" id="slip"></div><button class="btn" style="width:100%;margin:0">WhatsApp par Order Bhejein</button></form></section>
+<footer>Rang Boutique — Sample website.</footer><a class="waFloat" href="https://wa.me/923058545286" target="_blank" rel="noopener">WhatsApp</a>
+<script>
+// ===== CLIENT SETTINGS / CONFIG — sirf yahan se badlein =====
+const CONFIG={business:"Rang Boutique",whatsapp:"923058545286",sample:true};
+const fmt=n=>"Rs "+Number(n).toLocaleString("en-PK");
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add("on")),{threshold:.12});$$(".rv").forEach(el=>io.observe(el));
+$$("[data-tilt]").forEach(el=>{el.addEventListener("pointermove",e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`perspective(800px) rotateY(${x*14}deg) rotateX(${-y*14}deg) translateY(-4px)`});el.addEventListener("pointerleave",()=>el.style.transform="")});
+function sendWA(lines){window.open("https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent(lines.join("\n")),"_blank")}
+
+const ITEMS=[["Gulabi Lawn 3pc","lawn",4450,"🌸","linear-gradient(140deg,#fbcfe8,#f472b6)"],["Maroon Fancy Maxi","fancy",8990,"👗","linear-gradient(140deg,#881337,#be123c)"],["Bridal Lehenga Style","bridal",34990,"👰","linear-gradient(140deg,#7f1d1d,#d97706)"],["Printed Kurti","lawn",2250,"👚","linear-gradient(140deg,#fde68a,#f97316)"],["Chiffon Dupatta Set","fancy",5650,"🧣","linear-gradient(140deg,#c4b5fd,#7c3aed)"],["Mehndi Dress","bridal",12990,"💚","linear-gradient(140deg,#166534,#eab308)"]];
+let sel=ITEMS[0],selSize="M";
+const cats=[["all","Sab"],["lawn","Lawn"],["fancy","Fancy"],["bridal","Bridal"]];
+$("#filters").innerHTML=cats.map((c,i)=>`<button class="${i==0?'act':''}" data-c="${c[0]}">${c[1]}</button>`).join("");
+function render(c="all"){$("#grid").innerHTML=ITEMS.filter(i=>c=="all"||i[1]==c).map(i=>{let idx=ITEMS.indexOf(i);return `<article class="card"><div class="art" style="background:${i[4]}">${i[3]}</div><div class="in"><h3>${i[0]}</h3><p class="price">${fmt(i[2])}</p><small style="font-family:Arial">Sample price</small><div class="sizes">${["S","M","L","XL"].map(s=>`<button class="${s==selSize&&sel==i?'act':''}" onclick="pick(${idx},'${s}')">${s}</button>`).join("")}</div><button class="pick" onclick="pick(${idx},'${selSize}',true)">Ye Dress Order Karein</button></div></article>`}).join("")}
+render();
+$("#filters").onclick=e=>{if(e.target.dataset.c){$$("#filters button").forEach(b=>b.classList.remove("act"));e.target.classList.add("act");render(e.target.dataset.c)}};
+function pick(i,s,go){sel=ITEMS[i];selSize=s;$("#size").value=s;render(document.querySelector("#filters .act").dataset.c);draw();if(go)document.querySelector("#form").scrollIntoView({behavior:"smooth"})}
+function draw(){$("#item").value=sel[0]+" — "+fmt(sel[2]);$("#slip").textContent=`🧾 SAMPLE SLIP\n${CONFIG.business}\nDress: ${sel[0]}\nSize: ${$("#size").value}\nTotal: ${fmt(sel[2])}\nPayment: ${$("#pay").value}`}
+["size","pay"].forEach(id=>$("#"+id).addEventListener("input",()=>{selSize=$("#size").value;draw()}));draw();
+$("#form").onsubmit=e=>{e.preventDefault();sendWA([CONFIG.business+" — Order (Sample)","Naam: "+$("#name").value,"Mobile: "+$("#mob").value,"Dress: "+sel[0],"Size: "+$("#size").value,"Total: "+fmt(sel[2]),"Payment: "+$("#pay").value])};
+
+</script></body></html>
